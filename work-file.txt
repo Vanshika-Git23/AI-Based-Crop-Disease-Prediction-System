@@ -17,3 +17,7 @@
 -> Save dependencies : pip freeze > requirements.txt
 
 -> took 25 epoch cycles
+
+
+-> The app folder contains the app file
+  -->  use the command : streamlit run app/app.py
