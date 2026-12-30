@@ -8,10 +8,18 @@
 ## Screenshots
 
 ### Optical Scanner & Grad-CAM
-![FloraScan Grad-CAM Scanner](assets/screenshots/gradcam-demo.png)
-![FloraScan Grad-CAM Scanner](assets/screenshots/session-summary.png)
-![FloraScan Grad-CAM Scanner](assets/screenshots/picture1.png)
-![FloraScan Grad-CAM Scanner](assets/screenshots/picture2.png)
+<p align="center">
+  <img src="assets/screenshots/gradcam-demo.png" alt="gradcam-demo" width="85%" />
+</p>
+<p align="center">
+  <img src="assets/screenshots/session-summary.png" alt="Session Summary" width="85%" />
+</p>
+<p align="center">
+  <img src="assets/screenshots/picture1.png" alt="picture1" width="85%" />
+</p>
+<p align="center">
+  <img src="assets/screenshots/picture2.png" alt="picture2" width="85%" />
+</p>
 
 
 ## Features
