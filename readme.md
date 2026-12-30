@@ -67,7 +67,7 @@ FloraScan/
 
 ### 1. Clone the Repository
 ```bash
-git clone https://github.com/raj-endra-kushwah/AI-Based-Crop-Disease-Prediction-System
+git clone https://github.com/Vanshika-Git23/AI-Based-Crop-Disease-Prediction-System.git
 cd AI-Based-Crop-Prediction-System
 ```
 
